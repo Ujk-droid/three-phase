@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic[email-validator]
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+psycopg2-binary
+agents
+mcp
+openai
